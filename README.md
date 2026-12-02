@@ -55,3 +55,7 @@ python -m uvicorn app:app --reload
 - Improve video understanding with temporal analysis.
 - Add support for more audio and video formats.
 - Add automated unit and integration tests.
+
+## Application Screenshot
+
+![Multimodal AI Assistant](screenshots/streamlit-demo.webp)
