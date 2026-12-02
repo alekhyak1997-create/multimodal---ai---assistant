@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-multipart
+streamlit
+requests
+pillow
+transformers==4.44.2
+huggingface_hub==0.24.7
+torch
+faster-whisper
+opencv-python-headless

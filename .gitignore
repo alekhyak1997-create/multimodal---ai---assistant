@@ -1,0 +1,17 @@
+# python
+__pycache__/
+*.pyc
+
+# Virtual environments
+ai_venv/
+.venv/
+
+# AI model files
+models/
+
+#Uploaded files
+uploads/*
+!uploads/.gitkeep
+
+#VS Code
+.vscode/
